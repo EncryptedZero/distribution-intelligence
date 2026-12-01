@@ -1,0 +1,42 @@
+@import 'c/distributionTheme';
+
+.theme-toggle {
+    display: inline-flex;
+    gap: var(--di-spacing-xs);
+    padding: var(--di-spacing-xs);
+    border: 1px solid var(--di-color-border, var(--di-light-border));
+    border-radius: var(--di-radius-md);
+    background: var(--di-color-surface, var(--di-light-surface));
+}
+
+button {
+    min-block-size: 2.25rem;
+    padding-inline: var(--di-spacing-sm);
+    border: 1px solid transparent;
+    border-radius: var(--di-radius-sm);
+    background: transparent;
+    color: var(--di-color-text-primary, var(--di-light-text-primary));
+    font: inherit;
+    font-size: var(--di-font-size-sm);
+    cursor: pointer;
+    transition: background-color var(--di-transition-fast), border-color var(--di-transition-fast);
+}
+
+button:hover {
+    border-color: var(--di-color-hover, var(--di-light-hover));
+}
+
+button:active {
+    border-color: var(--di-color-active, var(--di-light-active));
+}
+
+button[aria-pressed='true'] {
+    background: var(--di-color-selected, var(--di-light-selected));
+    border-color: var(--di-color-primary, var(--di-light-primary));
+    font-weight: var(--di-font-weight-semibold);
+}
+
+button:focus-visible {
+    outline: 2px solid var(--di-color-focus, var(--di-light-focus));
+    outline-offset: 1px;
+}

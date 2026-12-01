@@ -1,0 +1,10 @@
+<template>
+    <div class="theme-toggle" role="group" aria-label="Color theme">
+        <button type="button" data-theme="light" aria-pressed={lightSelected} onclick={handleSelection}>
+            <span aria-hidden="true">☀&#xfe0e;</span> Light
+        </button>
+        <button type="button" data-theme="dark" aria-pressed={darkSelected} onclick={handleSelection}>
+            <span aria-hidden="true">☾</span> Dark
+        </button>
+    </div>
+</template>

@@ -153,6 +153,14 @@ The application shall distinguish between operational Salesforce data and extern
 
 For the MVP, external analytical data will be simulated using synthetic Salesforce records.
 
+### FR-008 — Workspace Themes
+
+Users shall be able to switch between light and dark themes within custom application workspaces.
+
+### FR-009 — Theme Preference Persistence
+
+User theme preferences shall persist across supported application sessions and navigation.
+
 ## 5. Nonfunctional Requirements
 
 | ID | Requirement |
@@ -169,6 +177,7 @@ For the MVP, external analytical data will be simulated using synthetic Salesfor
 | NFR-010 | Secrets, credentials and proprietary information shall never be committed to the repository. |
 | NFR-011 | Components shall avoid unnecessary server requests and redundant data retrieval. |
 | NFR-012 | Significant business logic shall include automated tests. |
+| NFR-013 | Custom components shall consume centralized semantic design tokens instead of duplicating presentation values. |
 
 ## 6. Solution Architecture
 

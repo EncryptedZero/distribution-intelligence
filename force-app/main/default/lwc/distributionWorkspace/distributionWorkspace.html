@@ -1,0 +1,9 @@
+<template>
+    <section class="di-theme workspace" data-theme={theme} aria-labelledby="workspace-title">
+        <header class="workspace-header">
+            <h2 id="workspace-title">Distribution Intelligence</h2>
+            <c-theme-toggle theme={theme} onthemechange={handleThemeChange}></c-theme-toggle>
+        </header>
+        <slot></slot>
+    </section>
+</template>

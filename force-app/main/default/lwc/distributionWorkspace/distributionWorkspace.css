@@ -1,0 +1,28 @@
+@import 'c/distributionTheme';
+
+.workspace {
+    padding: var(--di-spacing-md);
+    border-radius: var(--di-radius-lg);
+    background: var(--di-color-background);
+    color: var(--di-color-text-primary);
+}
+
+.workspace-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--di-spacing-md);
+    padding: var(--di-spacing-md);
+    border: 1px solid var(--di-color-divider);
+    border-radius: var(--di-radius-md);
+    background: var(--di-color-surface);
+    box-shadow: var(--di-shadow);
+}
+
+h2 {
+    margin: 0;
+    font-size: var(--di-font-size-lg);
+    font-weight: var(--di-font-weight-semibold);
+    line-height: var(--di-line-height);
+}

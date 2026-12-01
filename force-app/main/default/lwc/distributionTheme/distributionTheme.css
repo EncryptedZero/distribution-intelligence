@@ -1,0 +1,108 @@
+/* Local fallbacks leave the inherited semantic colors available to descendants. */
+:host {
+    --di-light-primary: #274C50;
+    --di-light-on-primary: #FFFFFF;
+    --di-light-secondary: #709B81;
+    --di-light-primary-dark: #1C383B;
+    --di-light-accent-light: #E8F0EB;
+    --di-light-background: #F5F7F6;
+    --di-light-surface: #FFFFFF;
+    --di-light-text-primary: #283334;
+    --di-light-text-secondary: #526363;
+    --di-light-border: #7A8986;
+    --di-light-divider: #D5DDDA;
+    --di-light-hover: #1C383B;
+    --di-light-active: #142B2D;
+    --di-light-selected: #DFEDE6;
+    --di-light-focus: #176B71;
+    --di-light-success: #256845;
+    --di-light-warning: #78531B;
+    --di-light-error: #A12836;
+    --di-light-info: #245B89;
+    --di-light-gold: #C3A471;
+    --di-light-chart-1: #274C50;
+    --di-light-chart-2: #48745A;
+    --di-light-chart-3: #84632E;
+    --di-light-chart-4: #685691;
+    --di-light-shadow: 0 2px 8px rgb(28 56 59 / 12%);
+    --di-font-family: inherit;
+    --di-font-size-sm: 0.875rem;
+    --di-font-size-md: 1rem;
+    --di-font-size-lg: 1.25rem;
+    --di-font-weight-semibold: 600;
+    --di-line-height: 1.5;
+    --di-spacing-xs: 0.25rem;
+    --di-spacing-sm: 0.5rem;
+    --di-spacing-md: 1rem;
+    --di-spacing-lg: 1.5rem;
+    --di-spacing-xl: 2rem;
+    --di-radius-sm: 0.25rem;
+    --di-radius-md: 0.5rem;
+    --di-radius-lg: 0.75rem;
+    --di-radius-pill: 999px;
+    --di-transition-fast: 150ms;
+}
+
+/* This class belongs on an element owned by the workspace template. */
+.di-theme {
+    --di-color-primary: var(--di-light-primary);
+    --di-color-on-primary: var(--di-light-on-primary);
+    --di-color-secondary: var(--di-light-secondary);
+    --di-color-primary-dark: var(--di-light-primary-dark);
+    --di-color-accent-light: var(--di-light-accent-light);
+    --di-color-background: var(--di-light-background);
+    --di-color-surface: var(--di-light-surface);
+    --di-color-text-primary: var(--di-light-text-primary);
+    --di-color-text-secondary: var(--di-light-text-secondary);
+    --di-color-border: var(--di-light-border);
+    --di-color-divider: var(--di-light-divider);
+    --di-color-hover: var(--di-light-hover);
+    --di-color-active: var(--di-light-active);
+    --di-color-selected: var(--di-light-selected);
+    --di-color-focus: var(--di-light-focus);
+    --di-color-success: var(--di-light-success);
+    --di-color-warning: var(--di-light-warning);
+    --di-color-error: var(--di-light-error);
+    --di-color-info: var(--di-light-info);
+    --di-color-gold: var(--di-light-gold);
+    --di-color-chart-1: var(--di-light-chart-1);
+    --di-color-chart-2: var(--di-light-chart-2);
+    --di-color-chart-3: var(--di-light-chart-3);
+    --di-color-chart-4: var(--di-light-chart-4);
+    --di-color-text: var(--di-color-text-primary);
+    --di-shadow: var(--di-light-shadow);
+}
+
+.di-theme[data-theme='dark'] {
+    --di-color-primary: #91C9CC;
+    --di-color-on-primary: #122426;
+    --di-color-secondary: #9CC4AC;
+    --di-color-primary-dark: #B0DBDD;
+    --di-color-accent-light: #263D36;
+    --di-color-background: #141E20;
+    --di-color-surface: #1D2B2E;
+    --di-color-text-primary: #EBF3F2;
+    --di-color-text-secondary: #B1C4C3;
+    --di-color-border: #617774;
+    --di-color-divider: #394D4F;
+    --di-color-hover: #B0DBDD;
+    --di-color-active: #CCEAEC;
+    --di-color-selected: #304940;
+    --di-color-focus: #9FE4E7;
+    --di-color-success: #88D5A8;
+    --di-color-warning: #F0CA85;
+    --di-color-error: #FFADB6;
+    --di-color-info: #A9D4FF;
+    --di-color-gold: #E4BF82;
+    --di-color-chart-1: #91C9CC;
+    --di-color-chart-2: #A0D2AD;
+    --di-color-chart-3: #E4BF82;
+    --di-color-chart-4: #C9B5FA;
+    --di-shadow: 0 2px 8px rgb(0 0 0 / 42%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    :host {
+        --di-transition-fast: 0ms;
+    }
+}
